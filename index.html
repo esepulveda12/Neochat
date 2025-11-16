@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat con GPT-5 Mini</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💬 Chat con GPT-5 Mini</h1>
+            <p>Conversación con IA de OpenAI</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="messages" class="messages-box">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <strong>GPT-5:</strong> ¡Hola! Soy GPT-5 Mini. ¿En qué puedo ayudarte hoy?
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <textarea 
+                    id="userInput" 
+                    placeholder="Escribe tu mensaje aquí..." 
+                    rows="3"
+                ></textarea>
+                <button id="sendBtn" onclick="sendMessage()">
+                    <span id="btnText">Enviar</span>
+                    <span id="btnLoader" class="loader" style="display: none;"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <p><strong>Nota:</strong> Esta aplicación consume la API de GPT-5 Mini via RapidAPI</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
